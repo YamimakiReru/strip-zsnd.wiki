@@ -57,3 +57,4 @@ strip-zsnd.py [OPTIONS] INPUT_PATH [OUTPUT_PATH]
 - **--detect**: Detect zero-runs without creating any output file
 - **--force (-f)**: Overwrite the output file without confirmation, if it already exists
 - **--help**
+- **--version**
